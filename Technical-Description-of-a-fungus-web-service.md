@@ -29,4 +29,4 @@ Fungus reguarly deploy their trained models as AI bots on the social web. They a
 
 ## 5. Evolutinize their own behaviour based on fungus protocol (like SPORE)
 
-Their main behaviour is defined through a common protocol. Through this protocol, fungi are able to change their own behaviour and develop themselves further based on evolutionary algorithms.
+With the last four properties, the model of a fungus would at a certain point converge to a certain ideal state. And while their main behaviour is defined through a commonly agreed protocol, inside this protocol, fungi are able to change their own behaviour and develop themselves further based on evolutionary algorithms, which further broadens their flexibility and adaptability to the user's feedback.
