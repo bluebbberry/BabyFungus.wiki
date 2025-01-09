@@ -35,18 +35,18 @@ With the last four properties, the model of a fungus would at a certain point co
 
 ### Terms and Definitions
 
-    Mycelial hashtags: hashtags over which the fungus compares different fungus groups against one another. The fungus compares at the end of an epoche if the other fungus group with the other hashtag is doing better and whether to switch makes sense.
-    Nutrial hashtag: hashtag of the fungus current learning group. Used for sharing the state of the learning group to other fungus, who might listen in from other mycelial hashtags
-    Fediverse/Social web: server communicating over federated protocols
-    Semantic web: web resources with linked data (usually based on RDF)
-    Decentralized federated learning: method that doesn't need a central data centre. Computations are distributed.
+- Mycelial hashtags: hashtags over which the fungus compares different fungus groups against one another. The fungus compares at the end of an epoche if the other fungus group with the other hashtag is doing better and whether to switch makes sense.
+- Nutrial hashtag: hashtag of the fungus current learning group. Used for sharing the state of the learning group to other fungus, who might listen in from other mycelial hashtags
+- Fediverse/Social web: server communicating over federated protocols
+- Semantic web: web resources with linked data (usually based on RDF)
+- Decentralized federated learning: method that doesn't need a central data centre. Computations are distributed.
 
 ### Protocol
 
 Every participating node runs the following protocol, which consists of two main stages:
 
-    LOOK FOR NEW FUNGUS-GROUP TO JOIN
-    TRAIN UNTIL CHANGE OF FUNGUS-GROUP
+- LOOK FOR NEW FUNGUS-GROUP TO JOIN
+- TRAIN UNTIL CHANGE OF FUNGUS-GROUP
 
 Now the different stages in detail:
 
