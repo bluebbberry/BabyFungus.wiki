@@ -13,3 +13,20 @@ A web agents that is able to operate fully autonomous and change its behaviour i
 
 ## 1. Trains AI using decentralized federated learning
 
+Instead of centralized learning, where the learning happens at a central location, for example a data center, decentralized federated learning distributes the training and testing among independent nodes. There exist several variants depending whether the nodes only share updates to their models, which are then send to all other participating nodes, or whether they share their whole models with the other nodes.
+
+## 2. Uses knowledge graph for communication (e.g. RDF - Fuseki)
+
+Fungus nodes need a place to document their calculations, which is publicly available on the internet. Through this, links to fungus learning documentations can be easily linked to on the web. Also, old learning results can easily be re-used, for example in the case all nodes of a training group leave, but some decide later to come back. This is also used to document current behaviour of fungi on the social web, which users can go through and trace a fungus behaviour.
+
+## 3. Nodes act as agents, which means they can independently act (join and switch groups, etc.)
+
+Nodes can follow the training of other fungus by looking through their documented behaviour on the semantic web. Based on this, they are free to switch their learning groups if they expect their training to be more successful elsewere.
+
+## 4. Deploys itself and makes model available  to users (fruit) to get user feedback
+
+Fungus reguarly deploy their trained models as AI bots on the social web. They are then available to users through mentions or by sending requests to specific hashtags, which are then answered by the fungus bot. The bot's incentify to make itself public on the web stems from the need for user feedback to verify its own model, while users want to use the fungus functionality for certain tasks.
+
+## 5. Evolutinize their own behaviour based on fungus protocol (like SPORE)
+
+Their main behaviour is defined through a common protocol. Through this protocol, fungi are able to change their own behaviour and develop themselves further based on evolutionary algorithms.
