@@ -4,7 +4,7 @@ Basically, a fungus web service is first of all a web-service with a REST-API, b
 
 A web agents that is able to operate fully autonomous and change its behaviour in the collaboration with other similar web agents and human users. Through this, it should mimic as close as possible the behaviour of living beings that are not conscious, like plants or fungus (beyond of which it is assumed not to be possible with purely digital means).
 
-**To achieve this, a fungus has the following four main technical properties:**
+**To achieve this, a fungus has the following five main technical properties:**
 1. Trains AI using decentralized federated learning (e.g. flower.ai or simply numpy)
 2. Uses knowledge graph for communication (e.g. RDF - Fuseki)
 3. Nodes act as agents, which means they can independently act (join and switch groups, etc.)
