@@ -2,7 +2,7 @@ Basically, a fungus web service is first of all a web-service with a REST-API, b
 
 **Therefore, the goal of a fungus can be defined as follows:**
 
-A web agents that is able to operate fully autonomous and change its behaviour in the collaboration with other similar web agents and human users.
+A web agents that is able to operate fully autonomous and change its behaviour in the collaboration with other similar web agents and human users. Through this, it should mimic as close as possible the behaviour of living beings that are not conscious, like plants or fungus (beyond of which it is assumed not to be possible with purely digital means).
 
 **To achieve this, a fungus has the following four main technical properties:**
 1. Trains AI using decentralized federated learning (e.g. flower.ai or simply numpy)
